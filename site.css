@@ -117,6 +117,11 @@ h3{font:600 22px/1.05 var(--display);letter-spacing:-.025em;margin-bottom:12px}
 .rows{margin-top:auto;font-family:var(--mono);font-size:12px}
 .rows div{display:flex;justify-content:space-between;padding:7px 0;border-top:1px solid color-mix(in srgb,currentColor 22%,transparent)}
 
+.gt{border-top:3px double var(--ink);margin-top:34px;padding-top:22px;display:grid;grid-template-columns:54px repeat(3,1fr);gap:20px}
+.gt b{display:block;font:600 19px/1.2 var(--display);letter-spacing:-.02em;color:var(--acc)}
+.gt span:not(.mono){display:block;font-size:13.5px;color:var(--mute);line-height:1.45;margin-top:6px}
+.rm li b{font-weight:600}
+@media (max-width:760px){.gt{grid-template-columns:1fr;gap:14px}}
 .band{margin-top:14px;border:1px solid var(--line);border-radius:6px;padding:26px 24px;display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap}
 .band p{font:600 clamp(20px,2.4vw,30px)/1.1 var(--display);letter-spacing:-.025em}
 
