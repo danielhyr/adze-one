@@ -13,17 +13,16 @@
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
 <script>
 (function(){try{var t=localStorage.getItem('theme');if(!t&&matchMedia('(prefers-color-scheme: dark)').matches)t='dark';if(t)document.documentElement.setAttribute('data-theme',t)}catch(e){}
-try{if(!localStorage.getItem('seenIntro')&&!matchMedia('(prefers-reduced-motion: reduce)').matches){document.documentElement.classList.add('intro');localStorage.setItem('seenIntro','1')}}catch(e){}})();
+try{if(!localStorage.getItem('seenFlip')&&!matchMedia('(prefers-reduced-motion: reduce)').matches){document.documentElement.classList.add('intro');localStorage.setItem('seenFlip','1')}}catch(e){}})();
 </script>
-<link rel="stylesheet" href="/site.css?v=4">
+<link rel="stylesheet" href="/site.css?v=5">
 </head>
 <body>
-<div class="intro-screen" aria-hidden="true"><img src="/logo.png" alt="" width="180" height="180"></div>
 <a class="skip" href="#main">Skip to content</a>
 
 <nav class="nav" aria-label="Main">
   <div class="wrap">
-    <a class="wordmark" href="#top" aria-label="Adze One home">adze<span class="one">.one</span></a>
+    <a class="wordmark" href="#top" aria-label="Adze One home"><img class="mark" src="/logo.png" alt="" width="30" height="30"><span>adze<span class="one">.one</span></span></a>
     <ul>
       <li><a href="#how">How it works</a></li>
       <li><a href="#plays">The plays</a></li>
@@ -188,7 +187,6 @@ try{if(!localStorage.getItem('seenIntro')&&!matchMedia('(prefers-reduced-motion:
 </main>
 
 <script>
-var io=document.querySelector('.intro-screen');if(io){io.addEventListener('animationend',function(e){if(e.animationName==='introOut'){document.documentElement.classList.remove('intro')}})}
 document.getElementById('toggle').addEventListener('click',function(){
   var r=document.documentElement,d=r.getAttribute('data-theme')==='dark'?'light':'dark';
   r.setAttribute('data-theme',d);try{localStorage.setItem('theme',d)}catch(e){}
