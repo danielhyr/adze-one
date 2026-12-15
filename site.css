@@ -175,9 +175,10 @@ footer{border-top:1px solid var(--line);margin-top:60px;padding:20px 0 34px;disp
 @media (max-width:900px){.meta{grid-template-columns:repeat(2,1fr)}.line,.result{grid-template-columns:1fr;gap:8px}}
 
 
-/* logo mark and first-visit flip */
-.wordmark{display:inline-flex;align-items:center;gap:9px}
-.mark{width:30px;height:30px;display:block}
-.nav .wrap{perspective:600px}
-html.intro .mark{animation:markFlip 1.4s cubic-bezier(.3,.7,.2,1) .3s both}
-@keyframes markFlip{from{transform:rotateY(-720deg)}to{transform:rotateY(0)}}
+/* first-visit flip: logo mark turns over into the wordmark */
+.wordmark{display:inline-block;perspective:500px}
+.flip{position:relative;display:inline-block;transform-style:preserve-3d}
+.face-text{display:inline-block;backface-visibility:hidden;-webkit-backface-visibility:hidden}
+.face-mark{position:absolute;left:0;top:50%;width:36px;height:36px;margin-top:-18px;transform:rotateX(180deg);backface-visibility:hidden;-webkit-backface-visibility:hidden}
+html.intro .flip{animation:logoFlip 2.4s cubic-bezier(.4,.1,.2,1) both}
+@keyframes logoFlip{0%,55%{transform:rotateX(180deg)}100%{transform:rotateX(0)}}
