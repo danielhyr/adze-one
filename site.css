@@ -150,7 +150,7 @@ footer{border-top:1px solid var(--line);margin-top:60px;padding:20px 0 34px;disp
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn{transition:none}}
 
 /* case studies */
-.page-head{padding:clamp(50px,7vw,90px) 0 10px}
+.page-head{padding-top:clamp(50px,7vw,90px);padding-bottom:10px}
 .page-head h1{color:var(--ink);margin:18px 0 22px;max-width:16ch}
 .page-head h1 em{color:var(--acc)}
 .case{border:1px solid var(--line-2);border-top:3px solid var(--ink);background:var(--surface);padding:clamp(20px,3vw,36px);margin-top:30px}
