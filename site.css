@@ -226,3 +226,10 @@ span.one{display:inline!important;font:inherit!important;letter-spacing:inherit!
 .custom-in h3{margin-bottom:12px}
 .note{margin-top:14px}
 @media (max-width:900px){.bento .w2,.bento .w4,.bento .w6{grid-column:span 6}.custom-in{grid-template-columns:1fr}.tile{min-height:0}}
+
+/* grouped tiles: one calm surface, colour marks the group */
+.tile.tg,.tile.rc{border-top:3px solid var(--acc);border-radius:0 0 6px 6px;min-height:250px}
+.tile.rc{border-top-color:var(--teal)}
+.tile.tg .thead span:first-child{color:var(--acc)}
+.tile.rc .thead span:first-child{color:var(--teal)}
+.glabel.rc b{color:var(--teal)}

@@ -16,7 +16,7 @@ if(location.protocol==='http:'&&location.hostname.indexOf('adze.one')>-1){locati
 (function(){try{var t=localStorage.getItem('theme');if(!t&&matchMedia('(prefers-color-scheme: dark)').matches)t='dark';if(t)document.documentElement.setAttribute('data-theme',t)}catch(e){}
 try{if(!localStorage.getItem('seenFlip5')&&!matchMedia('(prefers-reduced-motion: reduce)').matches){document.documentElement.classList.add('first-visit');localStorage.setItem('seenFlip5','1')}}catch(e){}})();
 </script>
-<link rel="stylesheet" href="/site.css?v=17">
+<link rel="stylesheet" href="/site.css?v=18">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -156,52 +156,58 @@ try{if(!localStorage.getItem('seenFlip5')&&!matchMedia('(prefers-reduced-motion:
 
     <div class="bento">
       <div class="glabel mono"><b>Tighten</b><span>Revenue you already own</span></div>
-      <article class="tile t1 w4">
+      <article class="tile tg w2">
         <div class="thead mono"><span>S/01</span><span>Illustrative</span></div>
-        <h3>Quiet Account Radar</h3>
+        <h3>The Quiet List</h3>
         <p>We catch the customers who are quietly leaving while you can still win them back. An account that breaks its order rhythm reaches its rep that week, with the amount at stake.</p>
         <div class="rows"><div><span>Usual order gap</span><span>21 days</span></div><div><span>Days since last order</span><span>58</span></div><div><span>Status</span><span>Routed to owner</span></div></div>
       </article>
-      <article class="tile t2 w2">
+      <article class="tile tg w2">
         <div class="thead mono"><span>S/02</span><span>Illustrative</span></div>
         <h3>The Lost Deal Autopsy</h3>
         <p>We reread your lost deals, record the real reasons you lost, and hand back the ones worth reopening.</p>
         <div class="rows"><div><span>No decision</span><span>Reopen</span></div><div><span>Timing</span><span>Reopen</span></div><div><span>Price</span><span>Review</span></div></div>
       </article>
-      <article class="tile t3 w2">
+      <article class="tile tg w2">
         <div class="thead mono"><span>S/03</span><span>Illustrative</span></div>
-        <h3>The Value Ledger</h3>
+        <h3>The Receipts</h3>
         <p>A running record of the results each customer got, sent to them every quarter. The renewal call opens with proof they have already seen.</p>
-        <div class="rows"><div><span>Results</span><span>Logged as they happen</span></div><div><span>Value recap</span><span>Sent each quarter</span></div></div>
+        <div class="rows"><div><span>Results</span><span>Logged as they happen</span></div><div><span>Recap</span><span>Sent each quarter</span></div><div><span>Renewal window</span><span>Flagged 90 days out</span></div></div>
       </article>
-      <article class="tile t4 w2">
+      <article class="tile tg w2">
         <div class="thead mono"><span>S/04</span><span>Illustrative</span></div>
         <h3>Champion Watch</h3>
         <p>When your contact at a customer leaves or changes role, the account owner hears that week and wins over the new person.</p>
-        <div class="rows"><div><span>Champion</span><span>Changed jobs</span></div><div><span>New contact</span><span>Intro task created</span></div></div>
+        <div class="rows"><div><span>Champion</span><span>Changed jobs</span></div><div><span>New contact</span><span>Found</span></div><div><span>Owner</span><span>Intro task created</span></div></div>
       </article>
-      <article class="tile t4 w2">
+      <article class="tile tg w2">
         <div class="thead mono"><span>S/05</span><span>Illustrative</span></div>
         <h3>The Second Order</h3>
         <p>We watch each new customer from the first order to the fifth and flag the ones that stall.</p>
         <div class="rows"><div><span>Orders placed</span><span>1</span></div><div><span>Days since</span><span>45</span></div><div><span>Status</span><span>Flagged</span></div></div>
       </article>
-      <div class="glabel mono"><b>Reach</b><span>New revenue</span></div>
-      <article class="tile t4 w2">
+      <article class="tile tg w2">
         <div class="thead mono"><span>S/06</span><span>Illustrative</span></div>
-        <h3>Inbound Coverage</h3>
+        <h3>The Monday Sweep</h3>
+        <p>Every open deal needs a next step and a date. The ones without go to the manager each Monday.</p>
+        <div class="rows"><div><span>Open deals</span><span>84</span></div><div><span>No next step</span><span>19</span></div><div><span>Sent to manager</span><span>Monday</span></div></div>
+      </article>
+      <div class="glabel mono rc"><b>Reach</b><span>New revenue</span></div>
+      <article class="tile rc w2">
+        <div class="thead mono"><span>S/07</span><span>Illustrative</span></div>
+        <h3>No Lead Left</h3>
         <p>Every inbound lead gets an owner and a follow-up. We chase the ones no rep has touched.</p>
         <div class="rows"><div><span>New lead</span><span>Owner assigned</span></div><div><span>No touch in 2 days</span><span>Escalated</span></div></div>
       </article>
-      <article class="tile t2 w2">
-        <div class="thead mono"><span>S/07</span><span>Illustrative</span></div>
+      <article class="tile rc w2">
+        <div class="thead mono"><span>S/08</span><span>Illustrative</span></div>
         <h3>The Wallet Map</h3>
         <p>Your top 50 customers mapped for what they buy elsewhere, in dollars. Reps see where the room is.</p>
         <div class="rows"><div><span>Buys from you</span><span>2 of 5 lines</span></div><div><span>Open room</span><span>Priced per account</span></div></div>
       </article>
-      <article class="tile t3 w2">
-        <div class="thead mono"><span>S/08</span><span>Illustrative</span></div>
-        <h3>The Lookalike List</h3>
+      <article class="tile rc w2">
+        <div class="thead mono"><span>S/09</span><span>Illustrative</span></div>
+        <h3>The Twin List</h3>
         <p>Each month we rescore your ideal customer from your best accounts and hand reps new companies that match.</p>
         <div class="rows"><div><span>Scored from</span><span>Your best accounts</span></div><div><span>Refreshed</span><span>Monthly</span></div></div>
       </article>
