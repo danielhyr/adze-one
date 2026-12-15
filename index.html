@@ -15,7 +15,7 @@
 (function(){try{var t=localStorage.getItem('theme');if(!t&&matchMedia('(prefers-color-scheme: dark)').matches)t='dark';if(t)document.documentElement.setAttribute('data-theme',t)}catch(e){}
 try{if(!localStorage.getItem('seenFlip4')&&!matchMedia('(prefers-reduced-motion: reduce)').matches){document.documentElement.classList.add('first-visit');localStorage.setItem('seenFlip4','1')}}catch(e){}})();
 </script>
-<link rel="stylesheet" href="/site.css?v=14">
+<link rel="stylesheet" href="/site.css?v=15">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -96,6 +96,18 @@ try{if(!localStorage.getItem('seenFlip4')&&!matchMedia('(prefers-reduced-motion:
       <div class="res"><b>Live in 14 days</b><span><span class="one">One</span> build, shipped end to end</span><b>Yours to keep</b><span>It lives in your accounts with a written runbook, whether or not we stay</span></div>
     </div>
 
+    <div class="ledger in-flow">
+      <div class="ledger-head mono"><span>Sample 14-day launch plan</span><span>Illustrative schedule</span></div>
+      <ol class="plan">
+        <li><span class="mono">Days 1-2</span><b>Access and data check</b><span>We connect to your CRM and confirm the audit's top finding on live records.</span></li>
+        <li><span class="mono">Days 3-5</span><b>Data fixes</b><span>Duplicates merged, owners assigned, broken fields repaired.</span></li>
+        <li><span class="mono">Days 6-10</span><b>Build</b><span>Fields, rules, routing and alerts, built inside your CRM.</span></li>
+        <li><span class="mono">Days 11-12</span><b>Your sign-off</b><span>You approve the rules and the wording.</span></li>
+        <li><span class="mono">Day 13</span><b>Training</b><span>A live session for reps and managers, recorded.</span></li>
+        <li class="live"><span class="mono">Day 14</span><b>Live</b><span>Reps open their first worklist. The runbook is in your hands.</span></li>
+      </ol>
+    </div>
+
     <div class="rm">
       <span class="mono n">03</span>
       <div><h3>RevOps and GTM, monthly</h3><p><span class="mono">The gap</span>A system decays when no one runs it, and the rest of the audit list waits.</p></div>
@@ -105,17 +117,32 @@ try{if(!localStorage.getItem('seenFlip4')&&!matchMedia('(prefers-reduced-motion:
         <li><b>Tighten:</b> when RevOps is what you need, the month goes to data, routing, reporting and the handoffs between teams</li>
         <li><b>Reach:</b> a new GTM motion launches when the last one is paying and your reps have room for it</li>
         <li>Upkeep is included: data fixes, routing, reports and integrations that break, requested in a shared Slack channel</li>
-        <li>Each month you get <span class="one">one</span> report: dollars recovered against the audit number, what shipped and what is next</li>
+        <li>Each month we hold <span class="one">one</span> review call and walk you through the report: dollars recovered against the audit number, what shipped and what is next</li>
       </ul>
       <div class="res"><b><span class="one">One</span> ranked list</b><span>You always know what is next and why</span><b>No new headcount</b><span>We do the ops work your team has no time for</span></div>
     </div>
 
+    <div class="ledger in-flow">
+      <div class="ledger-head mono"><span>Sample monthly report</span><span>Illustrative figures, not client data</span></div>
+      <table>
+        <thead><tr><th>Line</th><th>This month</th><th class="num hide">Progress</th><th class="num">Revenue recovered</th></tr></thead>
+        <tbody>
+          <tr><td>01</td><td>Quiet accounts that ordered again</td><td class="num hide">9 of 41</td><td class="amt">$212,000</td></tr>
+          <tr><td>02</td><td>Lost deals reopened and won</td><td class="num hide">2 of 28</td><td class="amt">$96,000</td></tr>
+          <tr><td>03</td><td>Flagged accounts with an owner and a touch</td><td class="num hide">57 of 60</td><td class="amt">&ndash;</td></tr>
+          <tr><td>04</td><td>Upkeep requests closed</td><td class="num hide">11 of 12</td><td class="amt">&ndash;</td></tr>
+          <tr><td>05</td><td>New findings from this month's audit</td><td class="num hide">3 added</td><td class="amt">&ndash;</td></tr>
+        </tbody>
+        <tfoot><tr><td></td><td>Recovered this month, against $3,000,000 at stake</td><td class="num hide"></td><td class="amt">$308,000</td></tr></tfoot>
+      </table>
+    </div>
+
     <div class="gt">
-      <span class="mono">Our terms</span>
-      <div><b>Findings you can act on, or the audit is free</b><span>Each finding comes with the records behind it and a named owner.</span></div>
-      <div><b>Live in 14 days, or the setup fee comes back</b><span>The clock starts the day we get CRM access.</span></div>
-      <div><b>Two months, then month to month</b><span>After the first two months you can leave any time.</span></div>
-      <div><b>Everything we build is yours</b><span>Each system stays in your accounts with its runbook.</span></div>
+      <span class="mono">Our guarantees</span>
+      <div><span class="mono n">01</span><b>Findings you can act on, or the audit is free</b><span>Each finding comes with the records behind it and a named owner.</span></div>
+      <div><span class="mono n">02</span><b>Live in 14 days, or the setup fee comes back</b><span>The clock starts the day we get CRM access.</span></div>
+      <div><span class="mono n">03</span><b>Two months, then month to month</b><span>After the first two months you can leave any time.</span></div>
+      <div><span class="mono n">04</span><b>Everything we build is yours</b><span>Each system stays in your accounts with its runbook.</span></div>
     </div>
   </div>
 </section>
@@ -140,9 +167,9 @@ try{if(!localStorage.getItem('seenFlip4')&&!matchMedia('(prefers-reduced-motion:
       </article>
       <article class="tile t3">
         <div class="thead mono"><span>S/03</span><span>Illustrative</span></div>
-        <h3>Proof Before Renewal</h3>
-        <p>We assemble the results a customer got and put them in front of the customer before the renewal call.</p>
-        <div class="rows"><div><span>Results</span><span>Documented</span></div><div><span>Renewal window</span><span>Flagged 90 days out</span></div></div>
+        <h3>The Value Ledger</h3>
+        <p>We keep a running record of the results each customer got and send it to them on a schedule. The renewal call opens with proof they have already seen.</p>
+        <div class="rows"><div><span>Results</span><span>Logged as they happen</span></div><div><span>Value recap</span><span>Sent each quarter</span></div><div><span>Renewal window</span><span>Flagged 90 days out</span></div></div>
       </article>
       <article class="tile t4">
         <div class="thead mono"><span>S/04</span><span>Illustrative</span></div>
