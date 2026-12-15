@@ -214,3 +214,15 @@ span.one{display:inline!important;font:inherit!important;letter-spacing:inherit!
 .js-reveal .reveal{opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .6s cubic-bezier(.2,.7,.2,1)}
 .js-reveal .reveal.in{opacity:1;transform:none}
 @media (prefers-reduced-motion:reduce){.js-reveal .reveal{opacity:1;transform:none;transition:none}}
+
+/* systems grid */
+.bento .w2{grid-column:span 2}.bento .w4{grid-column:span 4}.bento .w6{grid-column:span 6}
+.bento .w2 h3{font-size:clamp(22px,2.1vw,28px)}
+.glabel{grid-column:1/-1;display:flex;gap:14px;align-items:baseline;border-top:1px solid var(--ink);padding-top:12px;margin-top:14px}
+.glabel:first-child{margin-top:0}
+.glabel b{font:600 20px/1 var(--display);letter-spacing:-.02em;color:var(--ink)}
+.tile.custom{min-height:0}
+.custom-in{display:grid;grid-template-columns:3fr 2fr;gap:28px;align-items:end}
+.custom-in h3{margin-bottom:12px}
+.note{margin-top:14px}
+@media (max-width:900px){.bento .w2,.bento .w4,.bento .w6{grid-column:span 6}.custom-in{grid-template-columns:1fr}.tile{min-height:0}}
