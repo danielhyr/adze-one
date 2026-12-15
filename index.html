@@ -15,7 +15,7 @@
 (function(){try{var t=localStorage.getItem('theme');if(!t&&matchMedia('(prefers-color-scheme: dark)').matches)t='dark';if(t)document.documentElement.setAttribute('data-theme',t)}catch(e){}
 try{if(!localStorage.getItem('seenFlip4')&&!matchMedia('(prefers-reduced-motion: reduce)').matches){document.documentElement.classList.add('first-visit');localStorage.setItem('seenFlip4','1')}}catch(e){}})();
 </script>
-<link rel="stylesheet" href="/site.css?v=11">
+<link rel="stylesheet" href="/site.css?v=12">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -39,32 +39,17 @@ try{if(!localStorage.getItem('seenFlip4')&&!matchMedia('(prefers-reduced-motion:
 <main id="main">
 <header class="hero wrap" id="top">
   <div class="panel">
-    <div class="eyebrow mono"><span>Adze <span class="one">One</span></span><span>GTM engineering and RevOps for B2B teams</span></div>
+    <div class="eyebrow mono"><span>GTM engineering and RevOps for B2B teams</span></div>
     <h1>Run <em>tighter.</em> Reach <em>further.</em></h1>
-    <p class="hero-sub"><span class="one">One</span> audit tells you whether to tighten what you have or build new pipeline. Then we do the work.</p>
-    <div class="steps">
-      <div><b>Audit</b><span>We read your CRM and order data and put a dollar figure on each finding</span></div>
-      <div><b>Launch setup</b><span>We build the fix for the biggest finding inside the CRM you run today</span></div>
-      <div><b>GTM and RevOps</b><span>We run <span class="one">one</span> new play a month and keep your systems working</span></div>
+    <p class="hero-sub"><span class="one">One</span> audit. <span class="one">One</span> direction. <span class="one">One</span> goal: optimize your business.</p>
+    <div class="steps one-up">
+      <div><b>GTM and RevOps</b><span>Expand and maintain while keeping your team lean.</span></div>
     </div>
     <div class="cta">
       <a class="btn" href="#how">See what the audit covers <span aria-hidden="true">↓</span></a>
     </div>
   </div>
 
-  <div class="ledger">
-    <div class="ledger-head mono"><span>Sample audit readout</span><span>Illustrative figures, not client data</span></div>
-    <table>
-      <thead><tr><th>Line</th><th>Finding</th><th class="num hide">Accounts</th><th class="num">Revenue at stake</th></tr></thead>
-      <tbody>
-        <tr><td>01</td><td>Customers with no order in 90 days</td><td class="num hide">41</td><td class="amt">$1,240,000</td></tr>
-        <tr><td>02</td><td>Customers ordering less than last year</td><td class="num hide">63</td><td class="amt">$860,000</td></tr>
-        <tr><td>03</td><td>Closed-lost deals worth reopening</td><td class="num hide">28</td><td class="amt">$510,000</td></tr>
-        <tr><td>04</td><td>Renewals due in 120 days with no value review</td><td class="num hide">17</td><td class="amt">$390,000</td></tr>
-      </tbody>
-      <tfoot><tr><td></td><td>Total revenue at stake</td><td class="num hide">149</td><td class="amt">$3,000,000</td></tr></tfoot>
-    </table>
-  </div>
 </header>
 
 <section id="how">
@@ -82,6 +67,20 @@ try{if(!localStorage.getItem('seenFlip4')&&!matchMedia('(prefers-reduced-motion:
       </ul>
       <div class="res"><b><span class="one">One</span> ranked list</b><span>Each finding with a dollar figure and the accounts behind it</span><b>Fixed scope</b><span>A short paid engagement with no retainer attached</span></div>
     </div>
+
+      <div class="ledger in-flow">
+    <div class="ledger-head mono"><span>Sample audit readout</span><span>Illustrative figures, not client data</span></div>
+    <table>
+      <thead><tr><th>Line</th><th>Finding</th><th class="num hide">Accounts</th><th class="num">Revenue at stake</th></tr></thead>
+      <tbody>
+        <tr><td>01</td><td>Customers with no order in 90 days</td><td class="num hide">41</td><td class="amt">$1,240,000</td></tr>
+        <tr><td>02</td><td>Customers ordering less than last year</td><td class="num hide">63</td><td class="amt">$860,000</td></tr>
+        <tr><td>03</td><td>Closed-lost deals worth reopening</td><td class="num hide">28</td><td class="amt">$510,000</td></tr>
+        <tr><td>04</td><td>Renewals due in 120 days with no value review</td><td class="num hide">17</td><td class="amt">$390,000</td></tr>
+      </tbody>
+      <tfoot><tr><td></td><td>Total revenue at stake</td><td class="num hide">149</td><td class="amt">$3,000,000</td></tr></tfoot>
+    </table>
+  </div>
 
     <div class="rm">
       <span class="mono n">02</span>
