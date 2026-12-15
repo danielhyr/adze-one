@@ -5,20 +5,25 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Adze One | Run tighter. Reach further.</title>
 <meta name="description" content="One audit tells you whether to tighten what you have or build new pipeline. Then Adze One does the work: one build, then one new play a month with RevOps upkeep included.">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" href="/favicon.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
 <script>
-(function(){try{var t=localStorage.getItem('theme');if(!t&&matchMedia('(prefers-color-scheme: dark)').matches)t='dark';if(t)document.documentElement.setAttribute('data-theme',t)}catch(e){}})();
+(function(){try{var t=localStorage.getItem('theme');if(!t&&matchMedia('(prefers-color-scheme: dark)').matches)t='dark';if(t)document.documentElement.setAttribute('data-theme',t)}catch(e){}
+try{if(!localStorage.getItem('seenIntro')&&!matchMedia('(prefers-reduced-motion: reduce)').matches){document.documentElement.classList.add('intro');localStorage.setItem('seenIntro','1')}}catch(e){}})();
 </script>
-<link rel="stylesheet" href="/site.css?v=3">
+<link rel="stylesheet" href="/site.css?v=4">
 </head>
 <body>
+<div class="intro-screen" aria-hidden="true"><img src="/logo.png" alt="" width="180" height="180"></div>
 <a class="skip" href="#main">Skip to content</a>
 
 <nav class="nav" aria-label="Main">
   <div class="wrap">
-    <a class="wordmark" href="#top" aria-label="Adze One home">adze<i>.</i>one</a>
+    <a class="wordmark" href="#top" aria-label="Adze One home">adze<span class="one">.one</span></a>
     <ul>
       <li><a href="#how">How it works</a></li>
       <li><a href="#plays">The plays</a></li>
@@ -35,7 +40,7 @@
 <main id="main">
 <header class="hero wrap" id="top">
   <div class="panel">
-    <div class="eyebrow mono"><span>Adze One</span><span>GTM engineering and RevOps for B2B teams</span></div>
+    <div class="eyebrow mono"><span>Adze <span class="one">One</span></span><span>GTM engineering and RevOps for B2B teams</span></div>
     <h1>Run <em>tighter.</em> Reach <em>further.</em></h1>
     <p class="hero-sub">One audit tells you whether to tighten what you have or build new pipeline. Then we do the work.</p>
     <div class="steps">
@@ -177,12 +182,13 @@
     <div class="cta">
       <a class="btn ink" href="mailto:daniel@adzeone.com?subject=Audit">Email us about an audit</a>
     </div>
-    <footer class="mono"><span>© 2026 Adze One</span><span>GTM engineering and RevOps · built in your CRM</span></footer>
+    <footer class="mono"><span>© 2026 Adze <span class="one">One</span></span><span>GTM engineering and RevOps · built in your CRM</span></footer>
   </div>
 </section>
 </main>
 
 <script>
+var io=document.querySelector('.intro-screen');if(io){io.addEventListener('animationend',function(e){if(e.animationName==='introOut'){document.documentElement.classList.remove('intro')}})}
 document.getElementById('toggle').addEventListener('click',function(){
   var r=document.documentElement,d=r.getAttribute('data-theme')==='dark'?'light':'dark';
   r.setAttribute('data-theme',d);try{localStorage.setItem('theme',d)}catch(e){}
