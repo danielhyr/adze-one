@@ -21,7 +21,7 @@ Within five months, [one in four had broken the pattern](https://cmapspublic2.ih
 
 They had no contract to cancel, so nothing told the store. A report of lost customers would miss anyone still buying a little.
 
-**Why it matters:** the same signs show up between businesses. A farm supplies distributor in the Balkans gave university researchers 38 months of invoices. From those alone, they could pick out a tenth of customers who were [almost five times as likely as average](https://www.mdpi.com/2076-3417/12/10/5001) to stop buying.
+**What's at stake:** your customers too, because the same signs show up between businesses. A farm supplies distributor in the Balkans gave university researchers 38 months of invoices. From those alone, they could pick out a tenth of customers who were [almost five times as likely as average](https://www.mdpi.com/2076-3417/12/10/5001) to stop buying.
 
 The surprise was what didn't help much: days since the last invoice, the number most people check first. How often a customer had bought over the years said more.
 
@@ -46,7 +46,7 @@ Bring names. A retention percentage arrives a quarter late, and you can't phone 
 1. **Off their own rhythm.** Customers whose orders are later or smaller than usual, biggest first. Ten at most.
 2. **Last week's names.** Who called, and what did the customer say?
 
-**Yes, but:** you won't save most of them. When business customers left one financial service, about 60% went for [reasons the supplier couldn't control](https://ideas.repec.org/a/eee/jbrese/v62y2009i3p291-296.html), such as a closure or a head office decision.
+**What's left:** the customers you can't save, and that's most of them. When business customers left one financial service, about 60% went for [reasons the supplier couldn't control](https://ideas.repec.org/a/eee/jbrese/v62y2009i3p291-296.html), such as a closure or a head office decision.
 
 That's a reason to keep the list short and the calls quick. Sort each answer into "we can fix this" or "we can't", and spend the week on the first pile.
 

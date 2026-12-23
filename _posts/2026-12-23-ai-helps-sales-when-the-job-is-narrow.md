@@ -9,7 +9,7 @@ Most companies now have AI. Most of them are still waiting for it to do somethin
 
 About 70% of firms use it, yet more than 80% say it hasn't changed their productivity or headcount in three years. That's from [a survey of almost 6,000 executives](https://www.nber.org/papers/w34836) in four countries, published in February by a team of economists.
 
-**Yes, but:** when researchers run proper experiments on AI in selling, some of the gains are large. The difference is the size of the job they give it.
+**What's left:** the jobs where AI did pay off. When researchers run proper experiments on AI in selling, some of the gains are large. The difference is the size of the job they give it.
 
 ## One company, five jobs, one big winner
 

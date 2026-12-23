@@ -21,7 +21,7 @@ We wanted to know where else this hides. The US Census Bureau counts both compan
 
 A wholesaler with under $5 million in sales has one location, near enough. Above $100 million, the average is more than nine. Manufacturers that size have almost six.
 
-**Why it matters:** the double counting collects in your largest customers. You can leave the small ones alone, which is most of the list.
+**What's at stake:** your largest customers, because that's where the double counting collects. You can leave the small ones alone, which is most of the list.
 
 Fastenal, which sells industrial supplies, shows how far the two counts can drift apart. It reports customer sites, and one customer can have several. Its active sites fell 8% in the third quarter while [sales rose 15%](https://s25.q4cdn.com/185498701/files/doc_financials/2026/Q3/Q3-2026-Earnings-Release-Final.pdf), mostly because its largest sites bought more.
 
@@ -47,7 +47,7 @@ Closures are a common reason to lose business. When customers of one financial s
 
 ## Software won't sort this out by name
 
-**Yes, but:** can't a tool merge the duplicates? It can merge the easy ones.
+**What's left:** the hard ones. A tool can merge the easy duplicates.
 
 [A September 2026 preprint](https://arxiv.org/abs/2609.04269) tested five matching methods on companies that win US federal contracts. In almost a quarter of the pairs that belonged to the same corporate family, the two names had no word in common. The best method found fewer than 5% of those.
 
