@@ -3,7 +3,7 @@
 (function(){
   var FORM_ID='';   /* number of the form in Kit */
   var ADDRESS='';   /* mailing address: Canadian anti-spam rules want it where consent is asked */
-  var NAME='That GTM Newsletter';
+  var NAME='No Lead Left';
   var CONTACT='hello@adze.one';
 
   var slots=document.querySelectorAll('[data-newsletter]');
@@ -15,7 +15,7 @@
     slot.className+=' nl';
     slot.innerHTML=
       '<div class="nl-copy"><h3></h3>'+
-      '<p>Notes on GTM engineering and RevOps, sent to your inbox.</p></div>'+
+      '<p>The Adze <span class="one">One</span> newsletter. Notes on GTM engineering and RevOps, sent to your inbox.</p></div>'+
       '<div class="nl-action"><form novalidate>'+
       '<label class="mono" for="'+id+'">Email</label>'+
       '<div class="nl-row"><input id="'+id+'" type="email" name="email_address" autocomplete="email" inputmode="email" placeholder="you@company.com" required aria-describedby="'+id+'-msg">'+
@@ -25,7 +25,7 @@
       '<p class="nl-legal"></p></div>';
     slot.querySelector('h3').textContent=NAME;
     slot.querySelector('.nl-legal').textContent=
-      'By subscribing you agree to get '+NAME+' by email from Adze One, '+ADDRESS+', '+CONTACT+'. Unsubscribe any time.';
+      'By subscribing you agree to get the '+NAME+' newsletter by email from Adze One, '+ADDRESS+', '+CONTACT+'. Unsubscribe any time.';
 
     var form=slot.querySelector('form'),input=form.elements.email_address,button=form.querySelector('button'),msg=slot.querySelector('.nl-msg');
     function say(text,bad){
