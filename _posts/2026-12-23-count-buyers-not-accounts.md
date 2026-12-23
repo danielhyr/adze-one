@@ -1,37 +1,45 @@
 ---
 title: "Your CRM says 6,000 accounts. You might have 800 buyers."
-description: "Counting locations as customers inflates your market. Inside your own customer list, it also hides the ones who are leaving."
+description: "Census data shows where the double counting sits: in your biggest customers. That makes it a smaller job to fix than it sounds."
 date: 2026-12-23 02:05:00 -0500
 topic: Data
 published: true
 ---
-Jeff Ignacio of RevOps Impact spent a few weeks mapping restaurant groups. One territory held 6,000 locations. Once he matched each location to the company that ran it, about 800 owners were left ([RevOps Impact Newsletter](https://revengine.substack.com/p/building-the-addressable-market-for)).
+Jeff Ignacio of RevOps Impact spent a few weeks mapping restaurant groups. One sales territory held 6,000 locations. Once he matched each location to the company that ran it, about 800 owners were left ([RevOps Impact Newsletter](https://revengine.substack.com/p/building-the-addressable-market-for)).
 
-{% include figures/buyers-800.html %}
+Restaurants are full of chains, so you'd expect that. We wanted to know whether it holds for companies that sell to wholesalers and manufacturers. The US Census Bureau counts both firms and locations, so we checked.
 
-A rep given 6,000 accounts and a rep given 800 buyers need different quotas, different call lists and different first sentences. Ignacio's warning is about new business: plan on storefronts and three teams end up chasing one buyer as if it were three.
+## Small customers are one place. Big ones are nine.
 
-Restaurants aren't an odd case. The same piece cites FRANdata's count of 433,558 franchised units, 57% of them run by owners with more than one. Distributors, manufacturers and freight shippers have their own version, with plants, branches and ship-to addresses.
+{% include figures/buyers-size.html %}
 
-We think the bigger cost sits somewhere he doesn't go: your existing customers.
+A wholesaler with under $5 million in sales has one location, near enough. Above $100 million, the average is more than nine. Manufacturers follow the same curve and reach almost six.
 
-## The same mistake hides churn
+So the double counting isn't spread evenly through your CRM. It collects in the accounts that matter most to your revenue. You can leave the small ones alone.
 
-Say a customer buys from you through three branches. Your system holds three accounts, because each branch has its own ship-to address. Here is one quarter, with made-up numbers.
+## Accountants settled this years ago
+
+US public companies have to disclose any customer worth 10% or more of revenue. The rule says entities known to be under common control count as a single customer ([ASC 280, via Deloitte](https://dart.deloitte.com/USDART/home/codification/presentation/asc280-10/roadmap-segment-reporting/chapter-5-entity-wide-disclosures/5-7-information-about-major-customers)). Three subsidiaries at 5% each make one 15% customer.
+
+Your finance team may already think this way. Your sales reports probably don't.
+
+## Counting by location hides what's happening
+
+Say a customer buys from you through three branches, and each branch is its own account. Here is one quarter, with made-up numbers.
 
 {% include figures/buyers-branches.html %}
 
-Read by account, you have a crisis at Oakville and two healthy customers. A rep calls Oakville and hears that the branch closed. False alarm.
+Read by account, Oakville is a crisis and the other two are fine. A rep calls Oakville, hears the branch has closed, and marks it as lost.
 
-Read by buyer, orders fell from $90,000 to $72,000. Hamilton picked up some of Oakville's volume, and the rest went somewhere else. One person in purchasing knows where. No one calls them, because no single account in your CRM looks like a $90,000 customer.
+Read by buyer, orders fell from $90,000 to $72,000. Hamilton picked up some of Oakville's volume and the rest went somewhere else. No one calls to ask, because no single account in your CRM looks like a $90,000 customer.
 
-It fails the other way too. A buyer who moves all ordering to one head office will look like two lost customers and one star.
+Closures like that are common. When two researchers asked business customers of a financial service why they had left, about 60% gave reasons the supplier couldn't control, such as a business closing or a decision made at head office ([Bogomolova and Romaniuk, Journal of Business Research](https://ideas.repec.org/a/eee/jbrese/v62y2009i3p291-296.html)). You need the whole buyer in view to tell a closed branch from a customer who is leaving.
 
-## Decide what counts as one buyer
+## Matching by name won't get you there
 
-Write the rule down before you clean a record. One sentence will do: *a buyer is the group of accounts where the same person or team decides who gets the order.*
+The tempting fix is software that merges similar names. A September 2026 study tested five matching methods on companies that win US federal contracts. In almost a quarter of the pairs that belonged to the same corporate family, the two names had no word in common. The best method found fewer than 5% of those ([Gupta, arXiv](https://arxiv.org/abs/2609.04269)). It's a preprint by one researcher, so the exact figures may move. The problem is easy to recognize, though: a company gets acquired and keeps its old name on the door.
 
-Then sort the evidence, because some matches lie.
+A person who knows the customer will beat the software on your top accounts. Use this to settle arguments:
 
 | Evidence | Trust it? |
 |---|---|
@@ -41,10 +49,10 @@ Then sort the evidence, because some matches lie.
 | Same phone number or address | Only with something else beside it |
 | Similar name | No. Look it up. |
 
-## Start with 50
+## Do the top 50 this week
 
-You don't need a cleanup project. Sort your customers by the past 12 months of revenue, take the top 50 rows, and ask the reps who own them one question: does anyone else on our list buy for the same company?
+Write your rule first. Ours is: *a buyer is the group of accounts where the same person or team decides who gets the order.* That's narrower than the accounting rule on purpose. Two divisions with one parent and separate purchasing teams are two sales conversations.
 
-Add a "buyer" column and fill it in for those rows. Then rerun two reports, your top customers and your slowing customers, by buyer. If both lists come back in the same order, you've lost an afternoon. If they don't, you've found your next call.
+Sort customers by the past 12 months of revenue and take the top 50. Ask the rep on each one a single question: who else on our list buys for the same company? Put the answer in a "buyer" column, then rerun your top customers and your slowing customers by buyer.
 
-That column drops into the [Quiet Accounts Finder](/downloads/quiet-accounts-finder.xlsx) as the customer name.
+If both lists come back in the same order, you've lost an afternoon. If they don't, you've found your next call. The same column drops into the [Quiet Accounts Finder](/downloads/quiet-accounts-finder.xlsx) as the customer name.
