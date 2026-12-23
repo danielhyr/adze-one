@@ -1,0 +1,63 @@
+# Pages CMS setup (https://pagescms.org/docs/). Each save in the editor is a commit.
+media:
+  - name: images
+    label: Images
+    input: images/blog
+    output: /images/blog
+    categories: [image]
+    rename: safe
+    maxsize: 2MB
+content:
+  - name: posts
+    label: Blog posts
+    type: collection
+    path: _posts
+    filename: '{year}-{month}-{day}-{primary}.md'
+    create: { label: New post }
+    view:
+      fields: [title, topic, published, date]
+      primary: title
+      sort: [date, title]
+      search: [title, description, topic]
+      default: { sort: date, order: desc }
+    fields:
+      - name: title
+        label: Title
+        type: string
+        required: true
+      - name: published
+        label: Published
+        type: boolean
+        default: false
+        description: Off keeps the post off adze.one. A saved draft can still be read in the public GitHub repo.
+      - name: description
+        label: Summary
+        type: text
+        required: true
+        description: One or two sentences. Shown under the title, in the blog list and in search results.
+      - name: topic
+        label: Topic
+        type: string
+        required: true
+        description: "One short label, such as Data, AI in sales or Operating rhythm."
+      - name: date
+        label: Date
+        type: date
+        required: true
+        description: Shown on the post and used to sort the list. It does not schedule the post.
+        options:
+          time: true
+          timezone: America/Toronto
+          format: "yyyy-MM-dd'T'HH:mm:ssXXX"
+          step: any
+      - name: body
+        label: Post
+        type: rich-text
+        options:
+          media: images
+          preserve:
+            - { start: '{{', end: '}}' }
+            - { start: '{%', end: '%}' }
+settings:
+  content:
+    merge: true
