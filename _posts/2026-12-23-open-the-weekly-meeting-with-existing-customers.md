@@ -25,7 +25,7 @@ They had no contract to cancel, so nothing told the store. A report of lost cust
 
 The surprise was what didn't help much: days since the last invoice, the number most people check first. How often a customer had bought over the years said more.
 
-So compare each customer with their own habit. Forty quiet days is normal for one buyer and alarming for another.
+A model can weigh all of that. A weekly meeting needs one simple cutoff, set from your own orders. Count the customers who once went 90 days without buying, and see how many came back. If nearly all of them did, wait longer before you call.
 
 ## The top of the agenda gets the attention
 
@@ -43,7 +43,7 @@ In our version customers go first and pipeline (the deals you're still working o
 
 Bring names. A retention percentage arrives a quarter late, and you can't phone it.
 
-1. **Off their own rhythm.** Customers whose orders are later or smaller than usual, biggest first. Ten at most.
+1. **Quiet or shrinking.** Customers past your cutoff, or buying less than last year, biggest first. Ten at most.
 2. **Last week's names.** Who called, and what did the customer say?
 
 **What's left:** the customers you can't save, and that's most of them. When business customers left one financial service, about 60% went for [reasons the supplier couldn't control](https://ideas.repec.org/a/eee/jbrese/v62y2009i3p291-296.html), such as a closure or a head office decision.
@@ -57,6 +57,6 @@ Change the order of the meeting and nothing else. Then count two things each wee
 - names on the list that no one in the room had raised before
 - customers who ordered again after the call
 
-The [Quiet Accounts Finder](/downloads/quiet-accounts-finder.xlsx) will build the first list from an order export.
+The [Quiet Accounts Finder](/downloads/quiet-accounts-finder.xlsx) will help you set the cutoff and list the customers past it.
 
 If both counts stay near zero, go back to the old agenda. It'll be right where you left it.

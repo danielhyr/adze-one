@@ -57,20 +57,24 @@ def quiet():
     N, M = 2000, 300  # order rows, customers
     wb = Workbook()
     intro(wb.active, "Quiet Accounts Finder", [
-        "1. On the Orders sheet, clear the sample rows and paste customer, order date and amount. Two years is ideal. It holds 2,000 orders and 300 customers.",
+        "1. On the Orders sheet, clear the sample rows in the three teal columns and paste customer, order date and amount. Two years is ideal. It holds 2,000 orders and 300 customers.",
         "2. On the Call list sheet, set the date to the day you exported the orders.",
-        "3. Read the Call list. It shows the 20 biggest customers who are past their usual gap between orders.",
-        "4. The multiple decides how late counts as quiet. 1.5 means one and a half times the usual gap. Lower it for earlier warnings.",
-        "Customers with fewer than three orders are left out, because two orders don't make a rhythm. Teal headers are yours to fill in. Navy headers are formulas.",
+        "3. Set your cutoff: the number of days without an order that counts as quiet. It starts at 90, but the right number differs from one business to the next.",
+        "4. To choose it, open the Set your cutoff sheet. It looks back through your own orders and shows how often customers went quiet for 30 to 180 days, and how often they came back. A lower cutoff warns you sooner and gives you more calls to people who were coming back anyway.",
+        "5. Read the Call list. It shows the 20 biggest quiet customers, ranked by what they bought in the 12 months up to their last order. Call from the top.",
+        "The usual gap is there so you know what normal looks like for that customer. Quiet is a reason to call. It doesn't prove the customer has left.",
+        "Customers with fewer than three orders are left out. Teal headers are yours to fill in. Navy headers are formulas.",
         "The sample companies and figures are made up."])
     o, c, q = wb.create_sheet("Orders"), wb.create_sheet("Customers"), wb.create_sheet("Call list", 1)
-    head(o, 1, ["Customer", "Order date", "Amount", "Customer no."], [34, 14, 14, 14], 3)
+    k = wb.create_sheet("Set your cutoff", 2)
+    head(o, 1, ["Customer", "Order date", "Amount", "Customer no.", "Days to next order", "Third order or later"], [34, 14, 14, 14, 14, 14], 3)
     rnd = random.Random(4)
     rows = []
     for name, gap, quiet_days, amt in [
         ("Sample Co. Alder", 21, 58, 8200), ("Sample Co. Birch", 30, 12, 6400), ("Sample Co. Cedar", 90, 170, 31000),
         ("Sample Co. Dogwood", 14, 6, 2100), ("Sample Co. Elm", 45, 96, 12500), ("Sample Co. Fir", 60, 41, 9800),
-        ("Sample Co. Hazel", 30, 49, 4300), ("Sample Co. Juniper", 180, 120, 52000)]:
+        ("Sample Co. Hazel", 30, 49, 4300), ("Sample Co. Juniper", 180, 120, 52000),
+        ("Sample Co. Maple", 30, 335, 7600), ("Sample Co. Oak", 45, 400, 5200)]:
         d = AS_OF - dt.timedelta(days=quiet_days)
         while d > AS_OF - dt.timedelta(days=700):
             rows.append((name, d, round(amt * rnd.uniform(.8, 1.2), -1)))
@@ -81,9 +85,13 @@ def quiet():
             o.cell(r, i, v)
     for r in range(2, N + 2):
         o[f"D{r}"] = f'=IF(A{r}="","",IF(COUNTIF(A$2:A{r},A{r})=1,MAX(D$1:D{r-1})+1,""))'
-    fmt(o, "B", 2, N + 1, DATE); fmt(o, "C", 2, N + 1, MONEY)
+        a, b = f"A$2:A${N+1}", f"B$2:B${N+1}"
+        o[f"E{r}"] = f'=IF(A{r}="","",IF(COUNTIFS({a},A{r},{b},">"&B{r})=0,"None yet",_xlfn.MINIFS({b},{a},A{r},{b},">"&B{r})-B{r}))'
+        # one row per customer and day, counted only once the customer had three orders
+        o[f"F{r}"] = f'=IF(A{r}="","",IF(AND(COUNTIFS(A$2:A{r},A{r},B$2:B{r},B{r})=1,COUNTIFS({a},A{r},{b},"<="&B{r})>=3),1,0))'
+    fmt(o, "B", 2, N + 1, DATE); fmt(o, "C", 2, N + 1, MONEY); fmt(o, "E", 2, N + 1, "0")
 
-    head(c, 1, ["Customer", "Orders", "First order", "Last order", "Usual gap (days)", "Days since last", "Past 12 months", "Status", "Rank"],
+    head(c, 1, ["Customer", "Orders", "First order", "Last order", "Usual gap (days)", "Days since last", "12 months to last order", "Status", "Rank"],
          [34, 10, 13, 13, 12, 12, 16, 16, 8])
     A, B, C = (f"Orders!${x}$2:${x}${N+1}" for x in "ABC")
     for r in range(2, M + 2):
@@ -93,25 +101,45 @@ def quiet():
         c[f"D{r}"] = f'=IF(A{r}="","",_xlfn.MAXIFS({B},{A},A{r}))'
         c[f"E{r}"] = f'=IF(A{r}="","",IF(B{r}<3,"",ROUND((D{r}-C{r})/(B{r}-1),0)))'
         c[f"F{r}"] = f"=IF(A{r}=\"\",\"\",'Call list'!$B$3-D{r})"
-        c[f"G{r}"] = f"=IF(A{r}=\"\",\"\",SUMIFS({C},{A},A{r},{B},\">\"&('Call list'!$B$3-365)))"
-        c[f"H{r}"] = f"=IF(A{r}=\"\",\"\",IF(E{r}=\"\",\"Too few orders\",IF(F{r}>E{r}*'Call list'!$B$4,\"Quiet\",\"On rhythm\")))"
+        c[f"G{r}"] = f"=IF(A{r}=\"\",\"\",SUMIFS({C},{A},A{r},{B},\">\"&(D{r}-365)))"
+        c[f"H{r}"] = f"=IF(A{r}=\"\",\"\",IF(E{r}=\"\",\"Too few orders\",IF(F{r}>='Call list'!$B$4,\"Quiet\",\"Active\")))"
         c[f"I{r}"] = f'=IF(H{r}="Quiet",COUNTIFS(H$2:H${M+1},"Quiet",G$2:G${M+1},">"&G{r})+COUNTIFS(H$2:H{r},"Quiet",G$2:G{r},G{r}),"")'
     for x in "CD": fmt(c, x, 2, M + 1, DATE)
     fmt(c, "G", 2, M + 1, MONEY)
 
     q["A1"], q["A1"].font = "Call list", Font(name="Arial", size=18, bold=True, color=NAVY)
     setting(q, 3, "Orders exported on", AS_OF, DATE)
-    setting(q, 4, "Quiet after this many usual gaps", 1.5)
+    setting(q, 4, "Quiet after this many days without an order", 90)
+    q["C4"], q["C4"].font = "Check this number on the Set your cutoff sheet.", Font(name="Arial", size=10, color=MUTE)
     q["A5"], q["B5"] = "Quiet customers", f'=COUNTIF(Customers!H2:H{M+1},"Quiet")'
-    q["A6"], q["B6"] = "What they bought in the past 12 months", f'=SUMIFS(Customers!G2:G{M+1},Customers!H2:H{M+1},"Quiet")'
+    q["A6"], q["B6"] = "What they bought in the 12 months to their last order", f'=SUMIFS(Customers!G2:G{M+1},Customers!H2:H{M+1},"Quiet")'
     q["B6"].number_format = MONEY
-    head(q, 8, ["Customer", "Past 12 months", "Usual gap (days)", "Days since last", "Last order", "Rep", "What they said"], [40, 16, 12, 12, 14, 20, 50])
+    head(q, 8, ["Customer", "12 months to last order", "Usual gap (days)", "Days since last", "Last order", "Rep", "What they said"], [52, 16, 12, 12, 14, 20, 50])
     for i in (6, 7): q.cell(8, i).fill = fill(TEAL)
     for r in range(9, 29):
         for col, src in zip("ABCDE", "AGEFD"):
             q[f"{col}{r}"] = f'=IFERROR(INDEX(Customers!${src}$2:${src}${M+1},MATCH(ROW()-8,Customers!$I$2:$I${M+1},0)),"")'
         for col in "ABCDEFG": q[f"{col}{r}"].border = line
     fmt(q, "B", 9, 28, MONEY); fmt(q, "E", 9, 28, DATE)
+
+    k["A1"], k["A1"].font = "Set your cutoff", Font(name="Arial", size=18, bold=True, color=NAVY)
+    k["A2"] = "Each row looks at the past times a customer went that long without an order, and what they did in the next 180 days."
+    head(k, 4, ["Days without an order", "Times it happened", "Ordered again within 180 days", "No order for 180 more days", "Share with no order"], [24, 16, 20, 20, 16], 1)
+    E, F = (f"Orders!${x}$2:${x}${N+1}" for x in "EF")
+    for r, days in enumerate((30, 45, 60, 90, 120, 180), 5):
+        k[f"A{r}"], k[f"A{r}"].fill = days, fill(SAND)
+        base = f"COUNTIFS({F},1,{B},\"<=\"&('Call list'!$B$3-A{r}-180),{E}"
+        k[f"B{r}"] = f'={base},">="&A{r})+{base},"None yet")'
+        k[f"D{r}"] = f'={base},">"&(A{r}+180))+{base},"None yet")'
+        k[f"C{r}"] = f"=B{r}-D{r}"
+        k[f"E{r}"] = f'=IF(B{r}=0,"",D{r}/B{r})'
+        k[f"E{r}"].number_format = "0%"
+        for col in "ABCDE": k[f"{col}{r}"].border = line
+    for r, t in enumerate(("If nearly everyone came back, wait longer. If many didn't, that cutoff is worth a call.",
+                           "Type your choice on the Call list sheet, in cell B4. You can change the days in column A.",
+                           "Only silences old enough to have a full 180 days after them are counted, so you need at least a year of orders. With fewer than about 20 in a row, treat the share as a rough guide.",
+                           "If your business is seasonal, check a cutoff against the same season."), 12):
+        k[f"A{r}"] = t
     return wb
 
 

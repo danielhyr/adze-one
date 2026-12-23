@@ -1,7 +1,7 @@
 (function(){
   var form=document.getElementById('check'),out=document.getElementById('result'),miss=document.getElementById('missing');
   var next={
-    'Audit':['Put a number on it.','List the customers who ordered less this year than last and add up the gap. The Quiet Accounts Finder does the sums.','/downloads/quiet-accounts-finder.xlsx','Download the Quiet Accounts Finder'],
+    'Audit':['Put a number on it.','List the customers who have gone quiet and add up what they used to buy. The Quiet Accounts Finder does the sums.','/downloads/quiet-accounts-finder.xlsx','Download the Quiet Accounts Finder'],
     'Data':['Give each account one owner.','Start with your 50 biggest customers. Fix the owner, merge the duplicates, and leave the other fields for later.','/framework/#data','Read the Data step'],
     'Zero in':['Agree on one problem.','Ask each leader to write down this quarter\'s top revenue problem before your next meeting. Compare the answers, pick one, and name its owner.','/framework/#zero-in','Read the Zero in step'],
     'Engineer':['Hand reps a list.','Flag the open deals with no next step each Monday and send each rep theirs. The Monday Sweep workbook sorts them by rep.','/downloads/monday-sweep.xlsx','Download the Monday Sweep']

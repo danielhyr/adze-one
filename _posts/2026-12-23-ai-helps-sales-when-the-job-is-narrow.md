@@ -55,7 +55,7 @@ Even the narrow version takes work. SaaStr, a software events company that works
 
 ## Try one step for 30 days
 
-1. **Pick a step where the alternative is silence.** Quotes with no follow-up, web forms after 5pm, or customers past their usual order date.
+1. **Pick a step where the alternative is silence.** Quotes with no follow-up, web forms after 5pm, or customers who haven't ordered in 90 days.
 2. **Bring your own list.** If you can't write down which customers the tool will work on, start there.
 3. **Give each rep one prompt at a time.** A name, a reason and a next step.
 4. **Leave half the customers out.** Pick them at random, then compare orders at the end of the month.
