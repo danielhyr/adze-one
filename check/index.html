@@ -1,0 +1,29 @@
+---
+layout: default
+nav: framework
+title: "ADZE self-check"
+description: "Twelve statements about how your team finds, fixes and follows up on revenue. Get a score for each part of the ADZE framework. No email needed."
+cta_title: "Talk the result through with us."
+---
+<header class="page-head wrap">
+  <span class="mono">Self-check</span>
+  <h1>The ADZE <em>self-check.</em></h1>
+  <p class="intro">Score each statement from 1 (not us) to 5 (that's us). It takes about three minutes. Your answers stay in this browser and we never see them.</p>
+</header>
+<section class="tight">
+  <div class="wrap">
+    <form id="check" class="check">
+{% assign groups = "Audit|We know which customers ordered less this year than last.;We can put a dollar figure on the deals we lost in the past year.;Someone reviews both lists at least once a month.#Data|Each account and open deal has one named owner.;Two people who pull the same report get the same number.;Duplicates and blank fields get fixed within a week of someone spotting them.#Zero in|Our leaders would name the same top revenue problem this quarter.;One person owns that problem.;We have written down the number that will tell us it's fixed.#Engineer|Reps get a short list of who to call and why. They don't build it.;A new lead gets an owner and a first touch within one business day.;Our process would keep running if the person who built it left." | split: "#" %}
+{% assign n = 0 %}{% for g in groups %}{% assign p = g | split: "|" %}{% assign qs = p[1] | split: ";" %}
+      <div class="cgroup"><div class="glabel mono"><b>{{ p[0] }}</b><span>{{ forloop.index }} of 4</span></div>
+{% for q in qs %}{% assign n = n | plus: 1 %}
+      <fieldset data-g="{{ p[0] }}"><legend><span class="mono">{{ n }}</span>{{ q }}</legend><div class="scale"><span class="mono" aria-hidden="true">Not us</span>{% for v in (1..5) %}<label><input type="radio" name="q{{ n }}" value="{{ v }}" required><span>{{ v }}</span></label>{% endfor %}<span class="mono" aria-hidden="true">That's us</span></div></fieldset>
+{% endfor %}      </div>
+{% endfor %}
+      <button class="btn ink" type="submit">See my score</button>
+      <p class="mono" id="missing" role="status"></p>
+    </form>
+    <div id="result" class="ledger score" hidden tabindex="-1"></div>
+  </div>
+</section>
+<script src="/check.js?v=1" defer></script>

@@ -1,0 +1,17 @@
+---
+layout: default
+nav: blog
+title: "Blog"
+description: "Notes on GTM engineering and RevOps from Adze One: finding quiet customers, rereading lost deals and building systems reps use."
+---
+<header class="page-head wrap">
+  <span class="mono">Blog</span>
+  <h1>Notes on GTM engineering <em>and RevOps.</em></h1>
+  <p class="intro">Working notes you can try on your own CRM this week.</p>
+</header>
+<section class="tight">
+  <div class="wrap">
+    <div class="posts">{% for post in site.posts %}{% include post-row.html %}{% endfor %}</div>
+    <p class="note mono"><a href="/feed.xml">RSS feed</a></p>
+  </div>
+</section>
