@@ -1,13 +1,17 @@
 ---
-title: "Your CRM says 6,000 accounts. You might have 800 buyers."
-description: "Census data shows where the double counting sits: in your biggest customers. That makes it a smaller job to fix than it sounds."
+title: "Your biggest customer might be hiding in 30 accounts"
+description: "Census data shows where the double counting sits: in your largest customers. That makes it a smaller job to fix than it sounds."
 date: 2026-12-23 02:05:00 -0500
 topic: Data
 published: true
 ---
-Jeff Ignacio of RevOps Impact spent a few weeks mapping restaurant groups. One sales territory held 6,000 locations. Once he matched each location to the company that ran it, about 800 owners were left ([RevOps Impact Newsletter](https://revengine.substack.com/p/building-the-addressable-market-for)).
+A company that maintains equipment for fast food restaurants was up for sale. The seller's pitch showed more than 80 locations across six brands, which looks like a safe spread of customers. Then someone checked who owned them.
 
-Restaurants are full of chains, so you'd expect that. We wanted to know whether it holds for companies that sell to wholesalers and manufacturers. The US Census Bureau counts both firms and locations, so we checked.
+{% include figures/buyers-deal.html %}
+
+About 30 of the locations belonged to one franchise group. That group could walk away with 38% of the revenue, and its contract was up in 14 months. The story comes from a person who reviewed the deal and wrote about it without naming the company ([Searchfunder](https://searchfunder.com/post/when-ten-customers-are-really-just-one-1)), so we can't check the numbers. The mistake is easy to make, though. The seller counted places, and the buyer needed to count decisions.
+
+We wanted to know how common that is among companies that sell to wholesalers and manufacturers. The US Census Bureau counts both firms and locations, so we looked.
 
 ## Small customers are one place. Big ones are nine.
 
@@ -16,6 +20,8 @@ Restaurants are full of chains, so you'd expect that. We wanted to know whether 
 A wholesaler with under $5 million in sales has one location, near enough. Above $100 million, the average is more than nine. Manufacturers follow the same curve and reach almost six.
 
 So the double counting isn't spread evenly through your CRM. It collects in the accounts that matter most to your revenue. You can leave the small ones alone.
+
+Fastenal, which sells industrial supplies, shows why the difference matters. It reports customer sites, and says a customer with several locations has several sites. In the third quarter of 2026 its active sites fell 8% to 90,759 while sales rose 15%, mostly because it sold more to its largest sites ([Fastenal earnings release](https://s25.q4cdn.com/185498701/files/doc_financials/2026/Q3/Q3-2026-Earnings-Release-Final.pdf)). Anyone reading the site count as a customer count would have guessed the business was shrinking.
 
 ## Accountants settled this years ago
 
