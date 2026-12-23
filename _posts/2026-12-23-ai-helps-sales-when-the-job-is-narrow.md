@@ -1,55 +1,65 @@
 ---
 title: "AI helps sales teams most when the job is narrow"
-description: "Controlled experiments show real gains from AI in selling. They also show where the gains stop, and it's close to where most teams start."
+description: "Controlled experiments found real sales gains from AI, mostly when it had one small step to do."
 date: 2026-12-23 02:15:00 -0500
 topic: AI in sales
 published: true
 ---
-About 70% of firms use AI, and more than 80% say it has done nothing for their productivity or headcount over the past three years. Those are the answers of almost 6,000 executives in the US, UK, Germany and Australia, collected by a group of economists that includes Nicholas Bloom and Steven Davis ([NBER, February 2026](https://www.nber.org/papers/w34836)).
+Most companies now have AI. Most of them are still waiting for it to do something.
 
-You could read that as proof AI doesn't work. The sales experiments say otherwise. In several of them researchers split customers or reps at random, gave one side AI and counted the difference. Some of the gains were large.
+About 70% of firms use it, yet more than 80% say it hasn't changed their productivity or headcount in three years. That's from [a survey of almost 6,000 executives](https://www.nber.org/papers/w34836) in four countries, published in February by a team of economists.
 
-## Same company, same year, very different results
+**Yes, but:** when researchers run proper experiments on AI in selling, some of the gains are large. The difference is the size of the job they give it.
 
-One online marketplace tested generative AI in separate parts of its business between 2023 and 2024. Five of those tests measured sales ([Fang and co-authors, arXiv](https://arxiv.org/html/2510.12049v4)).
+## One company, five jobs, one big winner
+
+An online marketplace gave AI several different jobs and measured sales against customers who didn't get it. [Five of those tests](https://arxiv.org/html/2510.12049v4) ran between 2023 and 2024.
 
 {% include figures/ai-five-jobs.html %}
 
-The winner answered shoppers' questions before they bought. Until then, those shoppers got an automatic reply saying no one was available. The AI had one job, and the alternative was silence.
+Look at the gap between first and second place. The winning AI answered shoppers' questions before they bought, and sales rose 16%. The runner-up managed 3%.
 
-The ad titles went the other way, though not by enough to rule out chance. The authors say the model hadn't been tuned for writing ads. (Two of them consulted for the marketplace and a third worked there.)
+What was it up against? An automatic message saying no one was available. Beating silence turns out to be a great job for a robot.
 
-## Good reps gained more when AI took the first step
+The researchers, some of whom worked with the marketplace, say the ad-writing model hadn't been tuned for ads. Its 4.5% drop is small enough to be chance.
 
-A telemarketing company selling credit cards randomly sent 3,144 customers to reps working alone or to reps paired with an AI. The AI made the opening call and found out who was interested. A person did the persuading. Customers who got the pair were almost twice as likely to buy ([Jia and co-authors, Academy of Management Journal](https://www3.fox.temple.edu/discover/wp-content/uploads/2025/07/Luo-2024-AI-Creativity_F.pdf)).
+## AI opened the call. A person closed it.
 
-Two details matter if you manage a team. The company already had its call list, so AI didn't choose the market. And the strongest reps took most of the benefit. Weaker reps faced a run of harder conversations and told the researchers they felt more stressed.
+A telemarketing company tried something similar with credit cards. It split 3,144 customers at random between reps working alone and reps paired with AI.
 
-## More advice made some reps worse off
+The AI made the opening call and found out who was interested. Then a person took over. Customers who got the pair were [almost twice as likely to buy](https://www3.fox.temple.edu/discover/wp-content/uploads/2025/07/Luo-2024-AI-Creativity_F.pdf).
 
-At a financial technology firm, researchers compared an AI sales coach with human managers. Reps in the middle of the pack improved the most. The bottom group got swamped by the volume of feedback, and the top group didn't want to hear it from a machine. When the researchers cut back how much the AI said, the bottom group improved ([Luo and co-authors, Journal of Marketing](https://journals.sagepub.com/doi/10.1177/0022242920956676)).
+**The catch:** the best reps got most of the benefit. Weaker reps got a run of harder conversations and more stress, because the easy calls were gone.
 
-So the same tool can help or hurt depending on how much you let it say.
+## Too much advice is also a problem
 
-## Long jobs are where it breaks
+A financial technology firm tested an AI sales coach against human managers. Reps in the middle improved the most, according to [the study in the Journal of Marketing](https://journals.sagepub.com/doi/10.1177/0022242920956676).
 
-In May 2025, Salesforce's own researchers published a test of common CRM tasks. The best AI agents finished about 58% of them when one instruction was enough. When the task took some back and forth, that fell to about 35% ([CRMArena-Pro](https://arxiv.org/abs/2505.18878)).
+The bottom group drowned in feedback. The top group didn't care to be coached by software.
 
-## Our read
+Then the researchers made the AI say less, and the bottom group got better. Plenty of meetings could use the same setting.
 
-Put the studies side by side and the wins share three things. Someone had already chosen the customers. The AI did one step. A person, or a simple yes from the customer, finished the job.
+## Longer jobs go wrong more often
+
+Salesforce's researchers built [a test of everyday CRM tasks](https://arxiv.org/abs/2505.18878) in May 2025. (CRM is the system where your customer records live.) The best AI agents finished 58% of the tasks that took one instruction.
+
+When a task needed some back and forth, that fell to 35%.
+
+**Our take:** the wins have a pattern. Someone had already chosen the customers, the AI did one step, and a person or the customer finished the job.
 
 {% include figures/ai-narrow-wide.html %}
 
-Many sales teams buy the opposite: one tool to pick the accounts, write the emails, follow up and book the meeting. We think that's a good part of why so many executives see no result.
+Many teams buy the top row. One tool picks the accounts, writes the emails, follows up and books the meeting. If it picks the wrong accounts, it does the rest very efficiently.
 
-SaaStr, which runs events for software founders, is a useful case because it runs several AI agents and publishes the workload. About 90% of the people its outbound agents write to come from its own database. Staff still spend 15 to 20 hours a week preparing lists, checking and training ([SaaStr](https://www.saastr.com/6-months-of-ai-sdrs-whats-worked)). The hours are the part vendors leave out.
+Even the narrow version takes work. SaaStr, a software events company that works with the vendors it uses, runs several AI agents. About 90% of its outbound contacts come from its own database, and staff still spend [15 to 20 hours a week](https://www.saastr.com/6-months-of-ai-sdrs-whats-worked) on lists, checks and training. That's half a job.
 
 ## Try one step for 30 days
 
-1. **Pick a step where the alternative is silence.** Quotes with no follow-up, web forms after 5pm, customers past their usual order date.
-2. **Bring your own list.** If you can't write down which customers the tool will work on, that's the first job.
+1. **Pick a step where the alternative is silence.** Quotes with no follow-up, web forms after 5pm, or customers past their usual order date.
+2. **Bring your own list.** If you can't write down which customers the tool will work on, start there.
 3. **Give each rep one prompt at a time.** A name, a reason and a next step.
-4. **Hold some customers back.** Pick half at random, leave AI out of it, and compare orders at the end.
+4. **Leave half the customers out.** Pick them at random, then compare orders at the end of the month.
 
-Step four is the one people skip, and it's how the experiments above found their answers. The [Quiet Accounts Finder](/downloads/quiet-accounts-finder.xlsx) will build a first list from an order export.
+The [Quiet Accounts Finder](/downloads/quiet-accounts-finder.xlsx) will build a first list from an order export.
+
+If the AI half orders more, keep going. If it doesn't, you've spent a month finding out instead of a year's contract.
