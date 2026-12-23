@@ -1,0 +1,20 @@
+/* newsletter signup, uses the colours and type from site.css */
+.nl{display:grid;grid-template-columns:1fr 1fr;gap:20px 40px;align-items:start;border:1px solid var(--line-2);border-top:3px solid var(--teal);background:var(--surface);padding:clamp(20px,3vw,34px)}
+.nl h3{font-size:clamp(24px,2.8vw,36px);margin:0 0 10px}
+.nl-copy p{color:var(--mute);max-width:40ch}
+.nl label{display:block;margin-bottom:8px}
+.nl-row{display:flex;gap:8px}
+.nl input[type=email]{flex:1;min-width:0;height:46px;padding:0 14px;border:1px solid var(--line-2);border-radius:3px;background:var(--bg);color:var(--ink);font:400 16px/1 var(--text)}
+.nl input::placeholder{color:var(--mute);opacity:1}
+.nl input[aria-invalid]{border-color:#B3261E}
+.nl .btn{height:46px;cursor:pointer;white-space:nowrap}
+.nl .btn:disabled{opacity:.65;cursor:default;transform:none}
+.nl-trap{position:absolute;left:-9999px;width:1px;height:1px}
+.nl-msg{font:600 17px/1.35 var(--display);letter-spacing:-.015em;color:var(--teal)}
+.nl-msg:not(:empty){margin-top:12px}
+.nl-msg.bad{font:500 14px/1.4 var(--text);letter-spacing:0;color:#B3261E}
+.nl-legal{margin-top:12px;font-size:12.5px;line-height:1.5;color:var(--mute)}
+:root[data-theme="dark"] .nl-msg.bad{color:#FF9C93}
+:root[data-theme="dark"] .nl input[aria-invalid]{border-color:#FF9C93}
+@media (max-width:760px){.nl{grid-template-columns:1fr}}
+@media (max-width:420px){.nl-row{flex-direction:column}.nl input[type=email]{flex:none;width:100%}.nl .btn{justify-content:center}}
