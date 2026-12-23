@@ -9,7 +9,7 @@ A company that maintains equipment for fast food restaurants was up for sale. Th
 
 {% include figures/buyers-deal.html %}
 
-About 30 of the locations belonged to one franchise group. That group could walk away with 38% of the revenue, and its contract was up in 14 months. The story comes from a person who reviewed the deal and wrote about it without naming the company ([Searchfunder](https://searchfunder.com/post/when-ten-customers-are-really-just-one-1)), so we can't check the numbers. The mistake is easy to make, though. The seller counted places, and the buyer needed to count decisions.
+About 30 of the locations belonged to one franchise group. That group could walk away with 38% of the revenue, and its contract was up in 14 months. That's how one person who reviewed the deal tells it ([Searchfunder](https://searchfunder.com/post/when-ten-customers-are-really-just-one-1)). The seller counted places, and the buyer needed to count decisions.
 
 We wanted to know how common that is among companies that sell to wholesalers and manufacturers. The US Census Bureau counts both firms and locations, so we looked.
 
@@ -43,7 +43,7 @@ Closures like that are common. When two researchers asked business customers of 
 
 ## Matching by name won't get you there
 
-The tempting fix is software that merges similar names. A September 2026 study tested five matching methods on companies that win US federal contracts. In almost a quarter of the pairs that belonged to the same corporate family, the two names had no word in common. The best method found fewer than 5% of those ([Gupta, arXiv](https://arxiv.org/abs/2609.04269)). It's a preprint by one researcher, so the exact figures may move. The problem is easy to recognize, though: a company gets acquired and keeps its old name on the door.
+The tempting fix is software that merges similar names. A September 2026 preprint tested five matching methods on companies that win US federal contracts. In almost a quarter of the pairs that belonged to the same corporate family, the two names had no word in common. The best method found fewer than 5% of those ([Gupta, arXiv](https://arxiv.org/abs/2609.04269)). You've seen how it happens. A company gets acquired and keeps its old name on the door.
 
 A person who knows the customer will beat the software on your top accounts. Use this to settle arguments:
 

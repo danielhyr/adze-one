@@ -17,7 +17,7 @@ One online marketplace tested generative AI in separate parts of its business be
 
 The winner answered shoppers' questions before they bought. Until then, those shoppers got an automatic reply saying no one was available. The AI had one job, and the alternative was silence.
 
-The ad titles went the other way, though not by enough to rule out chance. The authors say the model hadn't been tuned for writing ads. Two of them consulted for the marketplace and a third worked there, so allow for some home-team optimism.
+The ad titles went the other way, though not by enough to rule out chance. The authors say the model hadn't been tuned for writing ads. (Two of them consulted for the marketplace and a third worked there.)
 
 ## Good reps gained more when AI took the first step
 
@@ -33,7 +33,7 @@ So the same tool can help or hurt depending on how much you let it say.
 
 ## Long jobs are where it breaks
 
-Salesforce's own researchers built a test of common CRM tasks. The best AI agents finished about 58% of them when one instruction was enough. When the task took some back and forth, that fell to about 35% ([CRMArena-Pro](https://arxiv.org/abs/2505.18878)). The test dates from May 2025 and models have improved since. We'd still expect the gap between short and long tasks to show up in your own trial.
+In May 2025, Salesforce's own researchers published a test of common CRM tasks. The best AI agents finished about 58% of them when one instruction was enough. When the task took some back and forth, that fell to about 35% ([CRMArena-Pro](https://arxiv.org/abs/2505.18878)).
 
 ## Our read
 
@@ -41,9 +41,9 @@ Put the studies side by side and the wins share three things. Someone had alread
 
 {% include figures/ai-narrow-wide.html %}
 
-Many sales teams buy the opposite: one tool to pick the accounts, write the emails, follow up and book the meeting. We think that's a good part of why so many executives see no result, though the survey doesn't test that.
+Many sales teams buy the opposite: one tool to pick the accounts, write the emails, follow up and book the meeting. We think that's a good part of why so many executives see no result.
 
-SaaStr, which runs events for software founders, is a useful case because it runs several AI agents and publishes the workload. About 90% of the people its outbound agents write to come from its own database. Staff still spend 15 to 20 hours a week preparing lists, checking and training ([SaaStr](https://www.saastr.com/6-months-of-ai-sdrs-whats-worked)). SaaStr works closely with the vendors it names, so treat its revenue figures as marketing. The hours are the part vendors leave out.
+SaaStr, which runs events for software founders, is a useful case because it runs several AI agents and publishes the workload. About 90% of the people its outbound agents write to come from its own database. Staff still spend 15 to 20 hours a week preparing lists, checking and training ([SaaStr](https://www.saastr.com/6-months-of-ai-sdrs-whats-worked)). The hours are the part vendors leave out.
 
 ## Try one step for 30 days
 

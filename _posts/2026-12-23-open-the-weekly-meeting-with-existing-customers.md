@@ -27,11 +27,11 @@ One finding there surprised us. Days since the last invoice, the number most peo
 
 Psychologists who study meetings have found that groups don't divide their time by importance. They tend to weight items by where they sit on the agenda ([The Psychologist, British Psychological Society](https://www.bps.org.uk/psychologist/towards-healthier-meetings)). The item at the bottom gets whatever is left.
 
-Look at where customers sit in yours. Jeff Ignacio's outline for a weekly business review is one of the better public ones. It puts at-risk revenue fourth, and he says it's the part teams tend to skip ([RevOps Impact](https://www.revopsimpact.com/blog/wbr-vs-qbr)).
+So we read 12 free weekly sales meeting agendas, including ones from [Pipedrive](https://www.pipedrive.com/en/blog/sales-meeting), [Sembly](https://www.sembly.ai/blog/the-perfect-sales-meeting-agenda/) and [TemplateHub](https://templatehub.app/meeting-agenda-template/sales/). Wins, numbers and pipeline show up again and again. Not one gives existing customers a slot of their own.
 
 {% include figures/agenda-bars.html %}
 
-In our version customers move to the front and pipeline keeps its 20 minutes. Given what the growth research says, we wouldn't cut it.
+In our version customers get the first 15 minutes and pipeline keeps its 20. Given what the growth research says, we wouldn't cut it.
 
 ## Fifteen minutes, two lists
 
