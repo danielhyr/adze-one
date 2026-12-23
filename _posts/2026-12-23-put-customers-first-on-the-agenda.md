@@ -3,6 +3,7 @@ title: "Your weekly revenue meeting starts with the wrong customers"
 description: "New business can cover a shrinking customer base for a year. Moving one agenda item to the top is a cheap way to see it sooner."
 date: 2026-12-23 01:55:00 -0500
 topic: Operating rhythm
+published: true
 ---
 Revenue is up 10%. Is the business healthy?
 

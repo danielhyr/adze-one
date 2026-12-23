@@ -5,6 +5,7 @@ booking: https://calendar.google.com/calendar/appointments/schedules/AcZssZ2n10k
 email: hello@adze.one
 timezone: America/Toronto
 markdown: kramdown
+future: true # a date never hides a post; "published" is the only switch
 permalink: /blog/:title/
 defaults:
   - scope: {path: "", type: posts}

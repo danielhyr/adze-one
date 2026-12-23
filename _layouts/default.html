@@ -3,11 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>{{ page.title }}{% unless page.title contains 'Adze One' %} | Adze One{% endunless %}</title>
-<meta name="description" content="{{ page.description }}">
+<title>{{ page.title | escape_once }}{% unless page.title contains 'Adze One' %} | Adze One{% endunless %}</title>
+<meta name="description" content="{{ page.description | escape_once }}">
 <link rel="canonical" href="{{ site.url }}{{ page.url | remove: 'index.html' }}">
-<meta property="og:title" content="{{ page.title }}">
-<meta property="og:description" content="{{ page.description }}">
+<meta property="og:title" content="{{ page.title | escape_once }}">
+<meta property="og:description" content="{{ page.description | escape_once }}">
 <meta property="og:type" content="website">
 <link rel="icon" href="/favicon.ico?v=2" sizes="any">
 <link rel="icon" type="image/png" href="/favicon.png?v=2">
@@ -20,7 +20,7 @@
 if(location.protocol==='http:'&&location.hostname.indexOf('adze.one')>-1){location.replace('https://'+location.host+location.pathname+location.search+location.hash)}
 (function(){try{var t=localStorage.getItem('theme');if(!t&&matchMedia('(prefers-color-scheme: dark)').matches)t='dark';if(t)document.documentElement.setAttribute('data-theme',t)}catch(e){}})();
 </script>
-<link rel="stylesheet" href="/site.css?v=21">
+<link rel="stylesheet" href="/site.css?v=22">
 <link rel="stylesheet" href="/newsletter.css?v=2">
 </head>
 <body>

@@ -3,6 +3,7 @@ title: "Your CRM says 6,000 accounts. You might have 800 buyers."
 description: "Counting locations as customers inflates your market. Inside your own customer list, it also hides the ones who are leaving."
 date: 2026-12-23 02:05:00 -0500
 topic: Data
+published: true
 ---
 Jeff Ignacio of RevOps Impact spent a few weeks mapping restaurant groups. One territory held 6,000 locations. Once he matched each location to the company that ran it, about 800 owners were left ([RevOps Impact Newsletter](https://revengine.substack.com/p/building-the-addressable-market-for)).
 

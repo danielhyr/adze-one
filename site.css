@@ -442,6 +442,12 @@ body>footer{border-top:1px solid var(--line-2);padding:48px 0 30px}
 .prose td{padding:11px 12px 11px 0;border-bottom:1px solid var(--line);vertical-align:top;font-variant-numeric:tabular-nums}
 .prose tfoot td{border-top:3px double var(--ink);border-bottom:0;font-weight:600}
 .prose ol{padding-left:22px}
+.prose h3{font-size:20px;line-height:1.25;margin-top:32px}
+.prose img{display:block;max-width:100%;height:auto;border:1px solid var(--line)}
+.prose blockquote{margin-left:0;padding-left:18px;border-left:2px solid var(--teal);color:var(--mute)}
+.prose code{font:.88em var(--mono)}
+.prose pre{overflow-x:auto;padding:16px;border:1px solid var(--line);font-size:14px;line-height:1.5}
+.prose hr{border:0;border-top:1px solid var(--line);margin:34px 0}
 @media (max-width:640px){
   .fig-b .lanes ol{grid-template-columns:1fr;gap:20px}
   .lanes li:not(:last-child)::after{content:"\2193";right:auto;left:50%;top:auto;bottom:-20px;transform:none}

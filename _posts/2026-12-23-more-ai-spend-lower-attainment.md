@@ -3,6 +3,7 @@ title: "At one company, more AI spend came with lower quota attainment"
 description: "Three findings from this year point at the same gap. The tools can write the email. No one told them which account to write to."
 date: 2026-12-23 02:15:00 -0500
 topic: AI in sales
+published: true
 ---
 Actively AI looked at an e-signature company with about 100 reps. For each extra $100 per rep per month that went into a coworker agent, quota attainment came in about 2% lower ([GTMnow](https://thegtmnewsletter.substack.com/p/ai-models-for-sales-anshul-gupta-actively)).
 
