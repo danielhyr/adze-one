@@ -28,13 +28,16 @@ document.getElementById('toggle').addEventListener('click',function(){
     'M385 413A45 45 0 1 1 295 413A45 45 0 1 1 385 413Z'+
     'M420 57H493V454H401C410 440 412 425 412 400V171C398 172 385 180 367 182C366 158 360 138 350 119C385 110 412 92 420 57Z';
   var logo=window.Path2D?new Path2D(LOGO):null,lx=0,ly=0,ls=0;
-  function place(){ /* fit the logo in the free space beside the headline; hide it if there is none */
-    ls=0;var h1=panel.querySelector('h1'),eb=panel.querySelector('.eyebrow'),st=panel.querySelector('.steps');if(!logo||!h1||!eb)return;
-    var p=panel.getBoundingClientRect(),rg=document.createRange();rg.selectNodeContents(h1);
-    var pad=parseFloat(getComputedStyle(panel).paddingRight),x0=rg.getBoundingClientRect().right-p.left+40,x1=w-pad;
-    var y0=eb.getBoundingClientRect().bottom-p.top+30,y1=(st?st.getBoundingClientRect().top-p.top:h-pad)-30;
-    var k=Math.min((x1-x0)/473,(y1-y0)/403,1.1);if(k<.4)return;
-    ls=k;lx=x1-493*k;ly=(y0+y1)/2-255.5*k;
+  function place(){ /* beside the headline: logo top on its cap line, logo bottom on its last baseline; hidden if there is no room */
+    ls=0;var h1=panel.querySelector('h1');if(!logo||!h1)return;
+    var p=panel.getBoundingClientRect(),rg=document.createRange(),cs=getComputedStyle(h1);rg.selectNodeContents(h1);
+    var rs=[].filter.call(rg.getClientRects(),function(r){return r.width>1}),lo=rs[0],hi=rs[0];if(!lo)return;
+    rs.forEach(function(r){if(r.top<lo.top)lo=r;if(r.bottom>hi.bottom)hi=r});
+    ctx.save();ctx.font=cs.fontWeight+' '+cs.fontSize+' '+cs.fontFamily;var m=ctx.measureText('R');ctx.restore();
+    var y0=lo.top-p.top+m.fontBoundingBoxAscent-m.actualBoundingBoxAscent,y1=hi.top-p.top+m.fontBoundingBoxAscent;
+    var x1=w-parseFloat(getComputedStyle(panel).paddingRight),x0=rg.getBoundingClientRect().right-p.left+32,k=(y1-y0)/404;
+    if(!(k>0)||x1-x0<473*k)return;
+    ls=k;lx=x1-493*k;ly=y0-54*k;
   }
   function outline(){
     if(!ls)return;
@@ -54,7 +57,7 @@ document.getElementById('toggle').addEventListener('click',function(){
       var dx=x-mx,dy=y-my,d=Math.sqrt(dx*dx+dy*dy),t=d<R?1-d/R:0;t=t*t*(3-2*t);
       var px=x,py=y;if(t>0&&d>0.01){px+=dx/d*t*5;py+=dy/d*t*5}
       ctx.beginPath();ctx.arc(px,py,1+t*2.6,0,6.2832);
-      ctx.fillStyle=t>0?'rgba('+Math.round(255-25*t)+','+Math.round(255-42*t)+','+Math.round(255-81*t)+','+(0.16+0.74*t)+')':'rgba(255,255,255,.16)';
+      ctx.fillStyle=t>0?'rgba('+Math.round(255-210*t)+','+Math.round(255-43*t)+','+Math.round(255-59*t)+','+(0.16+0.74*t)+')':'rgba(255,255,255,.16)';
       ctx.fill();
     }}
     outline();
