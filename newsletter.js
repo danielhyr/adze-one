@@ -15,7 +15,7 @@
     slot.className+=' nl';
     slot.innerHTML=
       '<div class="nl-copy"><h3></h3>'+
-      '<p>The Adze <span class="one">One</span> newsletter. Notes on GTM engineering and RevOps, sent to your inbox.</p></div>'+
+      '<p>The Adze <span class="one">One</span> newsletter, sent to your inbox.</p></div>'+
       '<div class="nl-action"><form novalidate>'+
       '<label class="mono" for="'+id+'">Email</label>'+
       '<div class="nl-row"><input id="'+id+'" type="email" name="email_address" autocomplete="email" inputmode="email" placeholder="you@company.com" required aria-describedby="'+id+'-msg">'+
