@@ -1,8 +1,8 @@
 /* Newsletter signup. Put <div data-newsletter></div> on a page and link
    newsletter.css and this file. Nothing shows until FORM_ID and ADDRESS are set. */
 (function(){
-  var FORM_ID='';   /* number of the form in Kit */
-  var ADDRESS='';   /* mailing address: Canadian anti-spam rules want it where consent is asked */
+  var FORM_ID='10373276';   /* number of the form in Kit */
+  var ADDRESS='1702-21 Hillcrest Ave, North York, ON M2N 7K2, Canada';   /* mailing address: Canadian anti-spam rules want it where consent is asked */
   var NAME='No Lead Left';
   var CONTACT='hello@adze.one';
 
@@ -22,7 +22,9 @@
       '<input class="nl-trap" type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">'+
       '<button class="btn ink" type="submit">Subscribe</button></div></form>'+
       '<p class="nl-msg" id="'+id+'-msg" role="status"></p>'+
-      '<p class="nl-legal"></p></div>';
+      '<p class="nl-legal"></p>'+
+      /* Kit's free plan keeps its credit on forms; remove this line on a paid plan */
+      '<p class="nl-kit"><a href="https://kit.com" target="_blank" rel="noopener">Built with Kit</a></p></div>';
     slot.querySelector('h3').textContent=NAME;
     slot.querySelector('.nl-legal').textContent=
       'By subscribing you agree to get the '+NAME+' newsletter by email from Adze One, '+ADDRESS+', '+CONTACT+'. Unsubscribe any time.';
