@@ -463,3 +463,5 @@ body>footer{border-top:1px solid var(--line-2);padding:48px 0 30px}
   .ags{grid-template-columns:1fr}
   .fig-b td,.fig-b th{font-size:13px;padding-right:8px}
 }
+.letters article p:not(.intro)+p:not(.yield){margin-top:12px}
+.svc-in p a:not(.link){text-decoration:underline;text-underline-offset:3px}
