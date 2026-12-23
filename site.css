@@ -389,7 +389,6 @@ body>footer{border-top:1px solid var(--line-2);padding:48px 0 30px}
   .fcols{grid-template-columns:1fr 1fr}
   .fbrand{grid-column:1/-1}
   .post-row{grid-template-columns:1fr;gap:10px}
-  .post-row .mono br{display:none}
   .scale{flex-wrap:wrap}
   .scale .mono{display:none}
   .scale label{flex:1}
