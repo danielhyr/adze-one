@@ -10,4 +10,4 @@ permalink: /blog/:title/
 defaults:
   - scope: {path: "", type: posts}
     values: {layout: post, nav: blog}
-exclude: [README.md, tools, vendor, Gemfile, Gemfile.lock]
+exclude: [README.md, email, tools, vendor, Gemfile, Gemfile.lock]
